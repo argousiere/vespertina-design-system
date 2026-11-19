@@ -51,5 +51,5 @@
 }
 
 .ves-gallery__item .ves-thumbnail__caption--clamped {
-  min-height: calc(var(--clamp-text-lines) * 1lh);
+  min-height: calc(var(--ves-clamp-text-lines) * 1lh);
 }

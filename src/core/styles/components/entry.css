@@ -2,8 +2,8 @@
   display: block;
   padding: var(--ves-grid-gutter);
   background: radial-gradient(
-    ellipse 50% var(--main-glow-height) at 50% top,
-    var(--main-glow-color),
+    ellipse 50% var(--ves-main-glow-height) at 50% top,
+    var(--ves-main-glow-color),
     transparent
   );
 }

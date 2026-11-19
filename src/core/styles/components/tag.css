@@ -13,7 +13,7 @@
   display: inline-flex;
   position: relative;
   align-items: center;
-  border: 1px solid var(--ves-tag-border-color);
+  border: var(--ves-border-width-1) solid var(--ves-tag-border-color);
   background: oklch(from var(--ves-tag-bg-color) l c h / 0.1);
   padding: 0 var(--ves-spacing-6);
   min-width: 0;
@@ -34,9 +34,9 @@
     &::before {
       position: absolute;
       z-index: -1;
-      transition: border-color 0.08s linear;
+      transition: border-color var(--ves-duration-1) var(--ves-easing-linear);
       inset: var(--ves-tag-focus-offset);
-      border-width: 1px;
+      border-width: var(--ves-border-width-1);
       border-style: solid;
       border-color: var(--ves-global-color-cerulean);
       content: '';
@@ -75,7 +75,7 @@
 }
 
 .ves-tag-box {
-  border: 1px solid var(--ves-global-color-kyanite);
+  border: var(--ves-border-width-1) solid var(--ves-global-color-kyanite);
   width: 100%;
 }
 

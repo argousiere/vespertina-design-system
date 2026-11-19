@@ -11,5 +11,5 @@ html {
   scrollbar-color: var(--ves-scrollbar-thumb-color)
     var(--ves-scrollbar-track-color);
   scrollbar-width: thin;
-  scroll-padding: 8px;
+  scroll-padding: var(--ves-spacing-3);
 }

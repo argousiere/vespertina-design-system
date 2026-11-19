@@ -18,10 +18,10 @@
     100% 100%,
     0 100%
   );
-  margin-top: 16px;
+  margin-top: var(--ves-spacing-5);
   background-color: var(--ves-frame-color);
-  padding: 8px calc(var(--ves-trapezoid-clip-size) * 2) 8px
-    var(--ves-trapezoid-clip-size);
+  padding: var(--ves-spacing-3) calc(var(--ves-trapezoid-clip-size) * 2)
+    var(--ves-spacing-3) var(--ves-trapezoid-clip-size);
   width: fit-content;
   height: var(--ves-grid-size);
   font-size: var(--ves-font-size-lg);
@@ -30,7 +30,7 @@
 .ves-frame__content {
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--ves-frame-color);
+  border: var(--ves-border-width-1) solid var(--ves-frame-color);
   padding: var(--ves-frame-scrollbar-inset);
   min-height: 0;
 }

@@ -18,7 +18,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  transition: background-color 0.08s ease-in-out;
+  transition: background-color var(--ves-duration-1) var(--ves-easing-in-out);
   cursor: pointer;
   border: 0;
   background: transparent;
@@ -36,7 +36,7 @@
 }
 
 .ves-toolbar__action:focus-visible {
-  outline: 1px solid var(--ves-toolbar-action-focus-color);
+  outline: var(--ves-border-width-1) solid var(--ves-toolbar-action-focus-color);
   outline-offset: -1px;
 }
 

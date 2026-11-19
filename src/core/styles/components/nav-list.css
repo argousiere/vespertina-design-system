@@ -23,7 +23,7 @@
 .ves-nav-list-item__link {
   display: flex;
   align-items: center;
-  transition: background-color 0.08s ease-in-out;
+  transition: background-color var(--ves-duration-1) var(--ves-easing-in-out);
   padding: 0 var(--ves-spacing-6);
   height: var(--ves-nav-list-item-height);
   color: var(--ves-nav-list-item-color);
@@ -39,7 +39,7 @@
 }
 
 .ves-nav-list-item__link:focus-visible {
-  outline: 1px solid var(--ves-nav-list-item-focus-color);
+  outline: var(--ves-border-width-1) solid var(--ves-nav-list-item-focus-color);
   outline-offset: -1px;
 }
 

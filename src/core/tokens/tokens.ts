@@ -1,7 +1,7 @@
 // Source of truth for design tokens
 
 type StringValue = { value: string };
-type NumberValue = { value: number; unit?: 'rem' | 'px' }; // unitless when omitted
+type NumberValue = { value: number; unit?: 'rem' | 'px' | 'ms' }; // unitless when omitted
 type FluidNumberValue = NumberValue & { min?: number }; // shrinks to min on small viewports
 
 type BaseToken<T extends string, V extends StringValue | NumberValue> = {
@@ -15,6 +15,12 @@ export type FontSizeToken = BaseToken<'font-size', FluidNumberValue>;
 export type FontWeightToken = BaseToken<'font-weight', NumberValue>;
 export type SpacingToken = BaseToken<'spacing', FluidNumberValue>;
 export type GridSizeToken = BaseToken<'grid-size', NumberValue>;
+export type DimensionToken = BaseToken<'dimension', NumberValue>;
+export type LineHeightToken = BaseToken<'line-height', NumberValue>;
+export type BorderWidthToken = BaseToken<'border-width', NumberValue>;
+export type BorderRadiusToken = BaseToken<'border-radius', NumberValue>;
+export type DurationToken = BaseToken<'duration', NumberValue>;
+export type EasingToken = BaseToken<'easing', StringValue>;
 
 export type Token =
   | ColorToken
@@ -22,10 +28,30 @@ export type Token =
   | FontSizeToken
   | FontWeightToken
   | SpacingToken
-  | GridSizeToken;
+  | GridSizeToken
+  | DimensionToken
+  | LineHeightToken
+  | BorderWidthToken
+  | BorderRadiusToken
+  | DurationToken
+  | EasingToken;
 
 const tokens = {
+  base: {
+    '--ves-font-size-base': {
+      type: 'font-size',
+      name: 'base',
+      value: 14,
+      unit: 'px',
+    },
+  },
+
   colors: {
+    '--ves-global-color-black': {
+      type: 'color',
+      name: 'Black',
+      value: 'oklch(0 0 0)',
+    },
     '--ves-global-color-light': {
       type: 'color',
       name: 'Light',
@@ -395,6 +421,18 @@ const tokens = {
       value: 3.4286,
       unit: 'rem',
     },
+    '--ves-grid-line-width': {
+      type: 'dimension',
+      name: 'grid line width',
+      value: 1,
+      unit: 'px',
+    },
+    '--ves-grid-dot-size': {
+      type: 'dimension',
+      name: 'grid dot size',
+      value: 2,
+      unit: 'px',
+    },
   },
 
   'font-families': {
@@ -484,7 +522,7 @@ const tokens = {
     '--ves-font-weight-light': {
       type: 'font-weight',
       name: 'light',
-      value: 200,
+      value: 300,
     },
     '--ves-font-weight-regular': {
       type: 'font-weight',
@@ -496,7 +534,27 @@ const tokens = {
       name: 'semibold',
       value: 600,
     },
-    '--ves-font-weight-bold': { type: 'font-weight', name: 'bold', value: 800 },
+    '--ves-font-weight-bold': { type: 'font-weight', name: 'bold', value: 700 },
+  },
+
+  'line-heights': {
+    '--ves-line-height-none': { type: 'line-height', name: 'none', value: 1 },
+    '--ves-line-height-tight': {
+      type: 'line-height',
+      name: 'tight',
+      value: 1.2,
+    },
+    '--ves-line-height-snug': { type: 'line-height', name: 'snug', value: 1.3 },
+    '--ves-line-height-normal': {
+      type: 'line-height',
+      name: 'normal',
+      value: 1.5,
+    },
+    '--ves-line-height-relaxed': {
+      type: 'line-height',
+      name: 'relaxed',
+      value: 1.6,
+    },
   },
 
   spacing: {
@@ -565,6 +623,60 @@ const tokens = {
       min: 2.8571,
       unit: 'rem',
     },
+  },
+
+  'border-widths': {
+    '--ves-border-width-1': {
+      type: 'border-width',
+      name: '1',
+      value: 1,
+      unit: 'px',
+    },
+  },
+
+  'border-radii': {
+    '--ves-border-radius-none': {
+      type: 'border-radius',
+      name: 'none',
+      value: 0,
+    },
+  },
+
+  durations: {
+    '--ves-duration-1': {
+      type: 'duration',
+      name: '1',
+      value: 80,
+      unit: 'ms',
+    },
+    '--ves-duration-2': {
+      type: 'duration',
+      name: '2',
+      value: 150,
+      unit: 'ms',
+    },
+    '--ves-duration-3': {
+      type: 'duration',
+      name: '3',
+      value: 250,
+      unit: 'ms',
+    },
+    '--ves-duration-4': {
+      type: 'duration',
+      name: '4',
+      value: 300,
+      unit: 'ms',
+    },
+  },
+
+  easings: {
+    '--ves-easing-linear': { type: 'easing', name: 'linear', value: 'linear' },
+    '--ves-easing-in-out': {
+      type: 'easing',
+      name: 'in-out',
+      value: 'ease-in-out',
+    },
+    '--ves-easing-out': { type: 'easing', name: 'out', value: 'ease-out' },
   },
 } as const satisfies Record<string, Record<string, Token>>;
 

@@ -2,7 +2,7 @@
   --ves-entry-body-font-size: var(--ves-font-size-md);
   --ves-entry-body-line-height: var(--ves-grid-gutter);
   --ves-entry-body-block-gap: var(--ves-grid-gutter);
-  --ves-entry-body-heading-line-height: 1.3;
+  --ves-entry-body-heading-line-height: var(--ves-line-height-snug);
   --ves-entry-body-heading-letter-spacing: 0.1em;
 
   font-size: var(--ves-entry-body-font-size);

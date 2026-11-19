@@ -4,7 +4,7 @@
   display: flex;
   container-type: inline-size;
   flex-direction: column;
-  border: 1px solid var(--ves-border-color);
+  border: var(--ves-border-width-1) solid var(--ves-border-color);
   min-height: var(--ves-grid-size);
 }
 
@@ -29,11 +29,11 @@
 .ves-card__header + .ves-card__body,
 .ves-card__header + .ves-card__footer,
 .ves-card__body + .ves-card__footer {
-  border-top: 1px solid var(--ves-divider-color);
+  border-top: var(--ves-border-width-1) solid var(--ves-divider-color);
 }
 
 .ves-card__cover {
-  border-bottom: 1px solid var(--ves-divider-color);
+  border-bottom: var(--ves-border-width-1) solid var(--ves-divider-color);
 }
 
 .ves-card__title,
@@ -61,7 +61,7 @@
   text-align: right;
 
   .ves-label {
-    --clamp-text-lines: none;
+    --ves-clamp-text-lines: none;
 
     display: flex;
   }

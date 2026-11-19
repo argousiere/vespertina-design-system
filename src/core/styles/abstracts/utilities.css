@@ -1,8 +1,8 @@
 .clamp-text {
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: var(--clamp-text-lines, 1);
-  line-clamp: var(--clamp-text-lines, 1);
+  -webkit-line-clamp: var(--ves-clamp-text-lines, 1);
+  line-clamp: var(--ves-clamp-text-lines, 1);
   overflow: hidden;
   overflow-wrap: anywhere;
 }

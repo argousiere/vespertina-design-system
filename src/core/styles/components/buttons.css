@@ -30,23 +30,23 @@
   position: relative;
   align-items: center;
   transition:
-    border-color 0.08s linear,
-    --ves-btn-hole-radius 0.3s ease-out;
+    border-color var(--ves-duration-1) var(--ves-easing-linear),
+    --ves-btn-hole-radius var(--ves-duration-4) var(--ves-easing-out);
   cursor: pointer;
-  border: 1px solid var(--ves-btn-border-color);
-  border-radius: 0;
+  border: var(--ves-border-width-1) solid var(--ves-btn-border-color);
+  border-radius: var(--ves-border-radius-none);
   background-image: radial-gradient(
     circle,
     transparent var(--ves-btn-hole-radius),
     var(--ves-btn-hover-fill-color) calc(var(--ves-btn-hole-radius) + 1px)
   );
   background-color: transparent;
-  padding: 0 16px;
+  padding: 0 var(--ves-spacing-5);
   height: 36px;
   color: var(--ves-global-color-light);
   font-weight: var(--ves-font-weight-semibold);
   font-size: var(--ves-font-size-xs);
-  line-height: 1;
+  line-height: var(--ves-line-height-none);
   letter-spacing: 2px;
   text-shadow: 0 1px 0 var(--ves-global-color-midnight);
   text-transform: uppercase;
@@ -65,11 +65,11 @@
 .ves-btn:not(.ves-btn--primary, :disabled):is(:hover, :focus-visible) {
   --ves-btn-hole-radius: 0%;
 
-  transition-duration: 0.08s, 0s;
+  transition-duration: var(--ves-duration-1), 0s;
 }
 
 .ves-btn:focus-visible {
-  outline: 1px solid var(--ves-btn-border-color);
+  outline: var(--ves-border-width-1) solid var(--ves-btn-border-color);
   outline-offset: 3px;
 }
 
@@ -87,7 +87,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .ves-btn {
-    transition: border-color 0.08s linear;
+    transition: border-color var(--ves-duration-1) var(--ves-easing-linear);
   }
 }
 
@@ -95,9 +95,9 @@
   --ves-btn-frame-border-color: var(--ves-btn-border-color);
 
   transition:
-    border-color 0.08s linear,
-    --ves-btn-glow-start 0.25s ease-out,
-    --ves-btn-glow-opacity 0.15s ease-out;
+    border-color var(--ves-duration-1) var(--ves-easing-linear),
+    --ves-btn-glow-start var(--ves-duration-3) var(--ves-easing-out),
+    --ves-btn-glow-opacity var(--ves-duration-2) var(--ves-easing-out);
   border-color: var(--ves-btn-border-color);
   background: linear-gradient(
     to bottom,
@@ -136,31 +136,32 @@
     &::after {
       position: absolute;
       inset: var(--ves-btn-frame-offset);
-      border-width: 1px;
+      border-width: var(--ves-border-width-1);
       border-style: solid;
       content: '';
     }
 
     &::before {
       z-index: -1;
-      transition: border-color 0.08s linear;
+      transition: border-color var(--ves-duration-1) var(--ves-easing-linear);
       border-color: var(--ves-btn-frame-border-color);
     }
 
     &::after {
-      --c: var(--ves-btn-frame-corner-size);
-      --corner: conic-gradient(
-          from -90deg at var(--c) var(--c),
+      --ves-corner-mask-size: var(--ves-btn-frame-corner-size);
+      --ves-corner-mask: conic-gradient(
+          from -90deg at var(--ves-corner-mask-size) var(--ves-corner-mask-size),
           red 25%,
           #0000 0
         )
-        0 0 / calc(100% - var(--c)) calc(100% - var(--c)) border-box;
-      --inner: conic-gradient(red 0 0) padding-box;
-      -webkit-mask: var(--corner), var(--inner);
+        0 0 / calc(100% - var(--ves-corner-mask-size))
+        calc(100% - var(--ves-corner-mask-size)) border-box;
+      --ves-corner-mask-inner: conic-gradient(red 0 0) padding-box;
+      -webkit-mask: var(--ves-corner-mask), var(--ves-corner-mask-inner);
       -webkit-mask-composite: source-out;
       mask:
-        var(--corner) subtract,
-        var(--inner);
+        var(--ves-corner-mask) subtract,
+        var(--ves-corner-mask-inner);
       border-color: var(--ves-btn-tint);
       background: var(--ves-btn-tint) border-box;
     }

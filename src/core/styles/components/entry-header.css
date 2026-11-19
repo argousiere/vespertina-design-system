@@ -10,7 +10,8 @@
   align-items: flex-end;
   justify-content: center;
   gap: var(--ves-entry-header-meta-gap);
-  border-bottom: 1px solid var(--ves-page-header-border-color);
+  border-bottom: var(--ves-border-width-1) solid
+    var(--ves-page-header-border-color);
   height: var(--ves-grid-size);
 }
 

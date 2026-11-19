@@ -7,7 +7,7 @@
   --ves-dropdown-min-height: calc(var(--ves-grid-size) * 4);
 
   margin: 0;
-  border: 1px solid var(--ves-dropdown-border-color);
+  border: var(--ves-border-width-1) solid var(--ves-dropdown-border-color);
   background: var(--ves-dropdown-bg-color);
   padding: 0;
   width: var(--ves-dropdown-width);

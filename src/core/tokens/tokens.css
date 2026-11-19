@@ -2,31 +2,24 @@
 @import './generated-tokens.css';
 
 :root {
-  --ves-global-font-primary-name: 'Eurostile';
-
   --ves-foreground-color: var(--ves-global-color-moonrock);
-  --background-start-color: var(--ves-global-color-dusk);
-  --background-end-color: var(--ves-global-color-light);
-  --grid-line-color: oklch(71.558% 0.03836 223.453);
-  --grid-line-color-secondary: oklch(0.61 0.04 225);
-  --grid-line-color-tertiary: oklch(66.711% 0.09524 156.364);
-  --grid-line-width: 1px;
-  --grid-dot-color: oklch(0.39 0.04 190);
-  --grid-dot-size: 2px;
-  --grid-dot-offset: 0.5px;
+  --ves-background-start-color: var(--ves-global-color-dusk);
+  --ves-background-end-color: var(--ves-global-color-light);
+  --ves-grid-line-color: oklch(71.558% 0.03836 223.453);
+  --ves-grid-line-color-secondary: oklch(0.61 0.04 225);
+  --ves-grid-line-color-tertiary: oklch(66.711% 0.09524 156.364);
+  --ves-grid-dot-color: oklch(0.39 0.04 190);
 
-  --ves-border-radius: 0;
-
-  --vignette-shadow-start: oklch(0.14 0.01 249.02);
-  --vignette-shadow-end: oklch(0.14 0.02 247.84);
-  --vignette-glow-start: oklch(0.47 0.08 230 / 0.1);
-  --vignette-glow-end: oklch(0.18 0.06 250 / 0.1);
+  --ves-vignette-shadow-start: oklch(0.14 0.01 249.02);
+  --ves-vignette-shadow-end: oklch(0.14 0.02 247.84);
+  --ves-vignette-glow-start: oklch(0.47 0.08 230 / 0.1);
+  --ves-vignette-glow-end: oklch(0.18 0.06 250 / 0.1);
 
   --ves-border-color: var(--ves-global-color-kyanite);
   --ves-divider-color: var(--ves-global-color-kyanite);
 
-  --main-glow-color: var(--ves-global-color-kyanite);
-  --main-glow-height: calc(var(--ves-grid-size) * 3);
+  --ves-main-glow-color: var(--ves-global-color-kyanite);
+  --ves-main-glow-height: calc(var(--ves-grid-size) * 3);
 
   --ves-grid-gutter: var(--ves-grid-size);
 

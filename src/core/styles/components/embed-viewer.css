@@ -1,7 +1,9 @@
 .ves-embed-viewer {
   --ves-embed-viewer-aspect-ratio: 16 / 9;
   --ves-embed-viewer-bg-color: var(--ves-global-color-midnight);
-  --ves-embed-viewer-overlay-shade: rgb(0 0 0 / 0.75);
+  --ves-embed-viewer-overlay-shade: oklch(
+    from var(--ves-global-color-black) l c h / 0.75
+  );
 
   position: relative;
   aspect-ratio: var(--ves-embed-viewer-aspect-ratio);
@@ -17,7 +19,7 @@
 .ves-embed-viewer__frame {
   position: absolute;
   inset: 0;
-  transition: opacity 0.3s ease-in-out;
+  transition: opacity var(--ves-duration-4) var(--ves-easing-in-out);
   opacity: 0;
   border: 0;
   width: 100%;

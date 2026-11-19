@@ -4,16 +4,16 @@
   background: linear-gradient(
     to bottom,
     transparent,
-    var(--background-end-color)
+    var(--ves-background-end-color)
   );
   background-image:
     radial-gradient(
-      var(--vignette-glow-start) 29%,
-      var(--vignette-glow-end) 100%
+      var(--ves-vignette-glow-start) 29%,
+      var(--ves-vignette-glow-end) 100%
     ),
     radial-gradient(
-      var(--vignette-shadow-start) 71%,
-      var(--vignette-shadow-end) 100%
+      var(--ves-vignette-shadow-start) 71%,
+      var(--ves-vignette-shadow-end) 100%
     );
   isolation: isolate;
   color: var(--ves-foreground-color);
@@ -36,8 +36,8 @@
   }
 
   &::before {
-    --dot-grid-offset: calc(
-      var(--ves-grid-gutter) * -2 - (var(--grid-dot-size) / 2)
+    --ves-dot-grid-offset: calc(
+      var(--ves-grid-gutter) * -2 - (var(--ves-grid-dot-size) / 2)
     );
 
     mix-blend-mode: overlay;
@@ -45,46 +45,46 @@
       repeating-linear-gradient(
         to right,
         transparent 0 var(--ves-grid-gutter),
-        var(--grid-line-color-tertiary)
-          calc(var(--ves-grid-gutter) - var(--grid-line-width))
-          calc(var(--ves-grid-gutter) + var(--grid-line-width)),
-        transparent calc(var(--ves-grid-gutter) + var(--grid-line-width))
+        var(--ves-grid-line-color-tertiary)
+          calc(var(--ves-grid-gutter) - var(--ves-grid-line-width))
+          calc(var(--ves-grid-gutter) + var(--ves-grid-line-width)),
+        transparent calc(var(--ves-grid-gutter) + var(--ves-grid-line-width))
           calc(var(--ves-grid-gutter) * 2)
       ),
       repeating-linear-gradient(
         to bottom,
         transparent 0 var(--ves-grid-gutter),
-        var(--grid-line-color-tertiary)
-          calc(var(--ves-grid-gutter) - var(--grid-line-width))
-          calc(var(--ves-grid-gutter) + var(--grid-line-width)),
-        transparent calc(var(--ves-grid-gutter) + var(--grid-line-width))
+        var(--ves-grid-line-color-tertiary)
+          calc(var(--ves-grid-gutter) - var(--ves-grid-line-width))
+          calc(var(--ves-grid-gutter) + var(--ves-grid-line-width)),
+        transparent calc(var(--ves-grid-gutter) + var(--ves-grid-line-width))
           calc(var(--ves-grid-gutter) * 2)
       ),
       repeating-linear-gradient(
         to right,
-        var(--grid-line-color) 0,
-        var(--grid-line-color) var(--grid-line-width),
-        transparent calc(var(--grid-line-width) + 1px),
+        var(--ves-grid-line-color) 0,
+        var(--ves-grid-line-color) var(--ves-grid-line-width),
+        transparent calc(var(--ves-grid-line-width) + 1px),
         transparent var(--ves-grid-gutter)
       ),
       repeating-linear-gradient(
         to bottom,
-        var(--grid-line-color) 0 var(--grid-line-width),
-        transparent var(--grid-line-width) var(--ves-grid-gutter)
+        var(--ves-grid-line-color) 0 var(--ves-grid-line-width),
+        transparent var(--ves-grid-line-width) var(--ves-grid-gutter)
       ),
       repeating-linear-gradient(
         to bottom,
-        var(--grid-line-color-secondary) 0 var(--grid-line-width),
-        transparent var(--grid-line-width) 4px
+        var(--ves-grid-line-color-secondary) 0 var(--ves-grid-line-width),
+        transparent var(--ves-grid-line-width) 4px
       );
   }
 
   &::after {
     background-image: radial-gradient(
-      var(--grid-dot-color) 0 calc(var(--grid-dot-size) / 2),
-      transparent calc(var(--grid-dot-size) / 2) var(--grid-dot-size)
+      var(--ves-grid-dot-color) 0 calc(var(--ves-grid-dot-size) / 2),
+      transparent calc(var(--ves-grid-dot-size) / 2) var(--ves-grid-dot-size)
     );
-    background-position: var(--dot-grid-offset) var(--dot-grid-offset);
+    background-position: var(--ves-dot-grid-offset) var(--ves-dot-grid-offset);
     background-size: calc(var(--ves-grid-gutter) * 2)
       calc(var(--ves-grid-gutter) * 2);
   }
@@ -93,6 +93,6 @@
 body.vespertina-theme--dark {
   min-height: 100vh;
   scroll-behavior: smooth;
-  font-size: 1rem;
-  line-height: 1.6;
+  font-size: var(--ves-font-size-base);
+  line-height: var(--ves-line-height-relaxed);
 }

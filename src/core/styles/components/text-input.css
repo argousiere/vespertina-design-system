@@ -23,7 +23,7 @@
 .ves-text-input__label {
   color: var(--ves-text-input-color);
   font-size: var(--ves-font-size-sm);
-  line-height: 1.2;
+  line-height: var(--ves-line-height-tight);
   letter-spacing: 0.3em;
 }
 
@@ -31,9 +31,9 @@
   display: flex;
   align-items: center;
   transition:
-    border-color 0.08s linear,
-    background-color 0.08s linear;
-  border: 1px solid var(--ves-text-input-border-color);
+    border-color var(--ves-duration-1) var(--ves-easing-linear),
+    background-color var(--ves-duration-1) var(--ves-easing-linear);
+  border: var(--ves-border-width-1) solid var(--ves-text-input-border-color);
   background-color: var(--ves-text-input-bg-color);
   padding: 0 var(--ves-spacing-4);
   height: var(--ves-text-input-height);
