@@ -69,7 +69,7 @@
 }
 
 .ves-btn:focus-visible {
-  outline: var(--ves-border-width-1) solid var(--ves-btn-border-color);
+  outline: var(--ves-state-focus-ring-width) solid var(--ves-btn-border-color);
   outline-offset: 3px;
 }
 

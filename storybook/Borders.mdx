@@ -1,0 +1,24 @@
+import { Meta, Title } from '@storybook/addon-docs/blocks';
+import tokens from '@core/tokens/tokens';
+import TokensTable from './TokensTable';
+
+<Meta title="Base/Borders" />
+
+export const borderColors = {
+  '--ves-border-color': { type: 'border-color' },
+  '--ves-divider-color': { type: 'border-color' },
+};
+
+<Title>Borders</Title>
+
+## Border Widths
+
+<TokensTable tokens={tokens['border-widths']} />
+
+## Border Radii
+
+<TokensTable tokens={tokens['border-radii']} />
+
+## Border Colors
+
+<TokensTable tokens={borderColors} />

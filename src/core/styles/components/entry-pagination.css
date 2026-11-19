@@ -48,9 +48,9 @@
   }
 
   &:focus-visible {
-    outline: var(--ves-border-width-1) solid
+    outline: var(--ves-state-focus-ring-width) solid
       var(--ves-entry-pagination-icon-color);
-    outline-offset: -1px;
+    outline-offset: var(--ves-state-focus-ring-offset);
   }
 
   &:active {
@@ -78,7 +78,7 @@
   font-weight: var(--ves-font-weight-semibold);
   font-size: var(--ves-font-size-2xs);
   font-family: var(--ves-font-family-primary);
-  letter-spacing: 0.2em;
+  letter-spacing: var(--ves-letter-spacing-3);
   text-transform: uppercase;
 }
 

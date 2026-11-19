@@ -6,7 +6,7 @@
   --ves-tag-border-color: var(--ves-global-color-cydonia);
   --ves-tag-bg-color: var(--ves-global-color-cydonia);
   --ves-tag-focus-offset: -6px;
-  --ves-tag-letter-spacing: 0.3em;
+  --ves-tag-letter-spacing: var(--ves-letter-spacing-4);
   --ves-tag-min-chars: 3;
 
   display: inline-block;
@@ -89,7 +89,7 @@
   font-size: var(--ves-font-size-md);
   line-height: 38px;
   font-family: var(--ves-font-family-primary);
-  letter-spacing: 0.2em;
+  letter-spacing: var(--ves-letter-spacing-3);
   text-transform: uppercase;
 }
 

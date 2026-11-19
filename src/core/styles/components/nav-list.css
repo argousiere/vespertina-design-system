@@ -29,7 +29,7 @@
   color: var(--ves-nav-list-item-color);
   font-size: var(--ves-font-size-md);
   font-family: var(--ves-font-family-primary);
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ves-letter-spacing-2);
   text-decoration: none;
 }
 
@@ -39,8 +39,9 @@
 }
 
 .ves-nav-list-item__link:focus-visible {
-  outline: var(--ves-border-width-1) solid var(--ves-nav-list-item-focus-color);
-  outline-offset: -1px;
+  outline: var(--ves-state-focus-ring-width) solid
+    var(--ves-nav-list-item-focus-color);
+  outline-offset: var(--ves-state-focus-ring-offset);
 }
 
 .ves-nav-list-item--active .ves-nav-list-item__link,

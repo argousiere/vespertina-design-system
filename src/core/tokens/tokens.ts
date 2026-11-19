@@ -1,7 +1,7 @@
 // Source of truth for design tokens
 
 type StringValue = { value: string };
-type NumberValue = { value: number; unit?: 'rem' | 'px' | 'ms' }; // unitless when omitted
+type NumberValue = { value: number; unit?: 'rem' | 'px' | 'ms' | 'em' }; // unitless when omitted
 type FluidNumberValue = NumberValue & { min?: number }; // shrinks to min on small viewports
 
 type BaseToken<T extends string, V extends StringValue | NumberValue> = {
@@ -21,6 +21,7 @@ export type BorderWidthToken = BaseToken<'border-width', NumberValue>;
 export type BorderRadiusToken = BaseToken<'border-radius', NumberValue>;
 export type DurationToken = BaseToken<'duration', NumberValue>;
 export type EasingToken = BaseToken<'easing', StringValue>;
+export type LetterSpacingToken = BaseToken<'letter-spacing', NumberValue>;
 
 export type Token =
   | ColorToken
@@ -34,7 +35,8 @@ export type Token =
   | BorderWidthToken
   | BorderRadiusToken
   | DurationToken
-  | EasingToken;
+  | EasingToken
+  | LetterSpacingToken;
 
 const tokens = {
   base: {
@@ -418,8 +420,8 @@ const tokens = {
     '--ves-grid-size': {
       type: 'grid-size',
       name: 'grid',
-      value: 3.4286,
-      unit: 'rem',
+      value: 48,
+      unit: 'px',
     },
     '--ves-grid-line-width': {
       type: 'dimension',
@@ -440,11 +442,6 @@ const tokens = {
       type: 'font-family',
       name: 'primary',
       value: "'Eurostile', Helvetica, Arial, sans-serif",
-    },
-    '--ves-font-family-secondary': {
-      type: 'font-family',
-      name: 'secondary',
-      value: 'Helvetica, Arial, sans-serif',
     },
     '--ves-font-family-mono': {
       type: 'font-family',
@@ -554,6 +551,33 @@ const tokens = {
       type: 'line-height',
       name: 'relaxed',
       value: 1.6,
+    },
+  },
+
+  'letter-spacings': {
+    '--ves-letter-spacing-1': {
+      type: 'letter-spacing',
+      name: '1',
+      value: 0.07,
+      unit: 'em',
+    },
+    '--ves-letter-spacing-2': {
+      type: 'letter-spacing',
+      name: '2',
+      value: 0.1,
+      unit: 'em',
+    },
+    '--ves-letter-spacing-3': {
+      type: 'letter-spacing',
+      name: '3',
+      value: 0.2,
+      unit: 'em',
+    },
+    '--ves-letter-spacing-4': {
+      type: 'letter-spacing',
+      name: '4',
+      value: 0.3,
+      unit: 'em',
     },
   },
 

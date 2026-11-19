@@ -25,7 +25,7 @@
   font-weight: var(--ves-font-weight-bold);
   font-size: var(--ves-font-size-md);
   font-family: var(--ves-font-family-primary);
-  letter-spacing: 0.2em;
+  letter-spacing: var(--ves-letter-spacing-3);
   text-decoration: none;
   text-overflow: ellipsis;
   text-transform: uppercase;
@@ -74,9 +74,9 @@
   }
 
   &:focus-visible {
-    outline: var(--ves-border-width-1) solid
+    outline: var(--ves-state-focus-ring-width) solid
       var(--ves-navbar-menu-btn-focus-color);
-    outline-offset: -1px;
+    outline-offset: var(--ves-state-focus-ring-offset);
   }
 
   &:active {

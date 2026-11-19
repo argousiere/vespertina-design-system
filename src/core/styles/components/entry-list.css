@@ -67,7 +67,7 @@
   min-width: 0;
   font-weight: var(--ves-font-weight-regular);
   font-size: var(--ves-font-size-md);
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ves-letter-spacing-2);
 }
 
 @media (width <= 600px) {

@@ -80,7 +80,7 @@
 .ves-card__subtitle {
   grid-area: subtitle;
   font-style: italic;
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ves-letter-spacing-2);
 }
 
 .ves-card__body,

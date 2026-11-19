@@ -80,13 +80,12 @@
   --ves-global-color-vespene-dark-4: oklch(0.22 0.102 145);
 
   /* grid */
-  --ves-grid-size: 3.4286rem; /* 48px */
+  --ves-grid-size: 48px;
   --ves-grid-line-width: 1px;
   --ves-grid-dot-size: 2px;
 
   /* font-families */
   --ves-font-family-primary: 'Eurostile', Helvetica, Arial, sans-serif;
-  --ves-font-family-secondary: Helvetica, Arial, sans-serif;
   --ves-font-family-mono: 'Space Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
 
   /* font-sizes */
@@ -112,6 +111,12 @@
   --ves-line-height-snug: 1.3;
   --ves-line-height-normal: 1.5;
   --ves-line-height-relaxed: 1.6;
+
+  /* letter-spacings */
+  --ves-letter-spacing-1: 0.07em;
+  --ves-letter-spacing-2: 0.1em;
+  --ves-letter-spacing-3: 0.2em;
+  --ves-letter-spacing-4: 0.3em;
 
   /* spacing */
   --ves-spacing-1: 0.1429rem; /* 2px */

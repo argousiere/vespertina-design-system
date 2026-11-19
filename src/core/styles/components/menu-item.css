@@ -53,8 +53,9 @@
 }
 
 .ves-menu-item:focus-visible {
-  outline: var(--ves-border-width-1) solid var(--ves-menu-item-focus-color);
-  outline-offset: -1px;
+  outline: var(--ves-state-focus-ring-width) solid
+    var(--ves-menu-item-focus-color);
+  outline-offset: var(--ves-state-focus-ring-offset);
 }
 
 .ves-menu-item--disabled {

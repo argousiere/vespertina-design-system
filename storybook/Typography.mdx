@@ -1,0 +1,32 @@
+import { Meta, Title } from '@storybook/addon-docs/blocks';
+import tokens from '@core/tokens/tokens';
+import TokensTable from './TokensTable';
+
+<Meta title="Design Tokens/Typography" />
+
+export const letterSpacings = {
+  ...tokens['letter-spacings'],
+  '--ves-paragraph-letter-spacing': { type: 'letter-spacing' },
+};
+
+<Title>Typography</Title>
+
+## Font Size Base
+
+<TokensTable tokens={tokens.base} />
+
+## Font Families
+
+<TokensTable tokens={tokens['font-families']} />
+
+## Font Weights
+
+<TokensTable tokens={tokens['font-weights']} />
+
+## Line Heights
+
+<TokensTable tokens={tokens['line-heights']} />
+
+## Letter Spacing
+
+<TokensTable tokens={letterSpacings} />
