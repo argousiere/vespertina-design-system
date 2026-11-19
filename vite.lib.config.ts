@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import dts from 'vite-plugin-dts';
+import fs from 'node:fs';
 import path from 'node:path';
 import pkg from './package.json' with { type: 'json' };
 
@@ -23,6 +24,19 @@ export default defineConfig(({ mode }) => {
         entryRoot: 'src',
         outDirs: ['dist'],
       }),
+      {
+        name: 'emit-design-tokens',
+        generateBundle() {
+          this.emitFile({
+            type: 'asset',
+            fileName: 'core/tokens.json',
+            source: fs.readFileSync(
+              path.resolve(import.meta.dirname, 'src/core/tokens/tokens.json'),
+              'utf8'
+            ),
+          });
+        },
+      },
     ],
     resolve: {
       alias: {

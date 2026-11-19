@@ -13,7 +13,7 @@
   --ves-global-color-cerulean: oklch(0.74 0.13 225);
   --ves-global-color-celestial: oklch(0.38 0.08 230);
   --ves-global-color-kyanite: oklch(0.36 0.08 234.03);
-  --ves-global-color-dusk: oklch(20.476% 0.04819 250.073);
+  --ves-global-color-dusk: oklch(0.20476 0.04819 250.073);
   --ves-global-color-midnight: oklch(0.18 0.03 229.2);
   --ves-global-color-asteroid-light-4: oklch(0.854 0.006 235);
   --ves-global-color-asteroid-light-3: oklch(0.728 0.009 235);
@@ -28,7 +28,7 @@
   --ves-global-color-cydonia-light-3: oklch(0.906 0.043 75.2);
   --ves-global-color-cydonia-light-2: oklch(0.87 0.06 75.2);
   --ves-global-color-cydonia-light-1: oklch(0.833 0.077 75.2);
-  --ves-global-color-cydonia: oklch(79.571% 0.09429 75.227);
+  --ves-global-color-cydonia: oklch(0.79571 0.09429 75.227);
   --ves-global-color-cydonia-dark-1: oklch(0.652 0.085 75.2);
   --ves-global-color-cydonia-dark-2: oklch(0.508 0.075 75.2);
   --ves-global-color-cydonia-dark-3: oklch(0.364 0.066 75.2);
@@ -85,8 +85,8 @@
   --ves-grid-dot-size: 2px;
 
   /* font-families */
-  --ves-font-family-primary: 'Eurostile', Helvetica, Arial, sans-serif;
-  --ves-font-family-mono: 'Space Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+  --ves-font-family-primary: 'Eurostile', 'Helvetica', 'Arial', sans-serif;
+  --ves-font-family-mono: 'Space Mono', 'SFMono-Regular', 'Menlo', 'Consolas', monospace;
 
   /* font-sizes */
   --ves-font-size-4xl: clamp(2.2857rem, 1.7959rem + 1.9048vw, 3.4286rem); /* 32px–48px */
@@ -134,7 +134,7 @@
   --ves-border-width-1: 1px;
 
   /* border-radii */
-  --ves-border-radius-none: 0;
+  --ves-border-radius-none: 0px;
 
   /* durations */
   --ves-duration-1: 80ms;
@@ -143,7 +143,7 @@
   --ves-duration-4: 300ms;
 
   /* easings */
-  --ves-easing-linear: linear;
-  --ves-easing-in-out: ease-in-out;
-  --ves-easing-out: ease-out;
+  --ves-easing-linear: cubic-bezier(0, 0, 1, 1);
+  --ves-easing-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+  --ves-easing-out: cubic-bezier(0, 0, 0.58, 1);
 }
