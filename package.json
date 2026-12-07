@@ -26,6 +26,7 @@
     },
     "./core/styles.css": "./dist/core/styles.css",
     "./core/tokens.css": "./dist/core/tokens.css",
+    "./core/tokens.json": "./dist/core/tokens.json",
     "./core/tokens": {
       "types": "./dist/core/tokens/tokens.d.ts",
       "import": "./dist/core/token-values.js",

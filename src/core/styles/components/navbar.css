@@ -1,9 +1,9 @@
 .ves-navbar {
-  --ves-navbar-logo-color: --ves-global-color-light;
+  --ves-navbar-logo-color: var(--ves-global-color-light);
   --ves-navbar-bg-color: var(--ves-global-color-midnight);
   --ves-navbar-padding-inline: var(--ves-spacing-10);
   --ves-navbar-border-color: var(--ves-global-color-kyanite);
-  --ves-navbar-border-width: 1px;
+  --ves-navbar-border-width: var(--ves-border-width-1);
   --ves-navbar-height: var(--ves-grid-size);
 
   display: flex;
@@ -25,7 +25,7 @@
   font-weight: var(--ves-font-weight-bold);
   font-size: var(--ves-font-size-md);
   font-family: var(--ves-font-family-primary);
-  letter-spacing: 0.2em;
+  letter-spacing: var(--ves-letter-spacing-3);
   text-decoration: none;
   text-overflow: ellipsis;
   text-transform: uppercase;
@@ -60,7 +60,7 @@
   flex-shrink: 0;
   justify-content: center;
   align-items: center;
-  transition: background-color 0.08s ease-in-out;
+  transition: background-color var(--ves-duration-1) var(--ves-easing-in-out);
   cursor: pointer;
   border: 0;
   background: transparent;
@@ -74,8 +74,9 @@
   }
 
   &:focus-visible {
-    outline: 1px solid var(--ves-navbar-menu-btn-focus-color);
-    outline-offset: -1px;
+    outline: var(--ves-state-focus-ring-width) solid
+      var(--ves-navbar-menu-btn-focus-color);
+    outline-offset: var(--ves-state-focus-ring-offset);
   }
 
   &:active {

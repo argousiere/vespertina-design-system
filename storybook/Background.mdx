@@ -1,0 +1,66 @@
+import { Canvas, Meta, Title } from '@storybook/addon-docs/blocks';
+import tokens from '@core/tokens/tokens';
+import TokensTable from './TokensTable';
+import * as BackgroundStories from './Background.stories';
+
+<Meta of={BackgroundStories} />
+
+export const gradientTokens = {
+  '--ves-background-start-color': { type: 'color' },
+  '--ves-background-end-color': { type: 'color' },
+};
+
+export const vignetteTokens = {
+  '--ves-vignette-glow-start': { type: 'color' },
+  '--ves-vignette-glow-end': { type: 'color' },
+  '--ves-vignette-shadow-start': { type: 'color' },
+  '--ves-vignette-shadow-end': { type: 'color' },
+};
+
+export const gridTokens = {
+  ...tokens.grid,
+  '--ves-grid-gutter': { type: 'dimension' },
+  '--ves-grid-line-color': { type: 'color' },
+  '--ves-grid-line-color-secondary': { type: 'color' },
+  '--ves-grid-line-color-tertiary': { type: 'color' },
+  '--ves-grid-dot-color': { type: 'color' },
+};
+
+export const mainGlowTokens = {
+  '--ves-main-glow-color': { type: 'color' },
+  '--ves-main-glow-height': { type: 'height' },
+};
+
+<Title>Background</Title>
+
+The page background is a vignette with a grid of lines and dots on top, drawn by the `.vespertina-theme--dark` theme class.
+
+## Dark mode
+
+<Canvas of={BackgroundStories.Dark} />
+
+## Gradient
+
+<TokensTable tokens={gradientTokens} />
+
+<Canvas of={BackgroundStories.Gradient} />
+
+## Vignette
+
+<TokensTable tokens={vignetteTokens} />
+
+<Canvas of={BackgroundStories.Vignette} />
+
+## Grid
+
+<TokensTable tokens={gridTokens} />
+
+<Canvas of={BackgroundStories.Grid} />
+
+## Main Glow
+
+The glow at the top of entries and entry pagination.
+
+<TokensTable tokens={mainGlowTokens} />
+
+<Canvas of={BackgroundStories.MainGlow} />

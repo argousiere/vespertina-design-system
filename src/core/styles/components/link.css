@@ -12,14 +12,14 @@
   }
 
   &:focus-visible {
-    outline: 1px solid currentcolor;
+    outline: var(--ves-state-focus-ring-width) solid currentcolor;
     text-decoration: none;
   }
 
   &:has(.ves-link__icon) {
     display: inline-flex;
     align-items: baseline;
-    line-height: 1;
+    line-height: var(--ves-line-height-none);
   }
 }
 

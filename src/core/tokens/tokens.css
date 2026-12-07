@@ -2,31 +2,28 @@
 @import './generated-tokens.css';
 
 :root {
-  --ves-global-font-primary-name: 'Eurostile';
-
   --ves-foreground-color: var(--ves-global-color-moonrock);
-  --background-start-color: var(--ves-global-color-dusk);
-  --background-end-color: var(--ves-global-color-light);
-  --grid-line-color: oklch(71.558% 0.03836 223.453);
-  --grid-line-color-secondary: oklch(0.61 0.04 225);
-  --grid-line-color-tertiary: oklch(66.711% 0.09524 156.364);
-  --grid-line-width: 1px;
-  --grid-dot-color: oklch(0.39 0.04 190);
-  --grid-dot-size: 2px;
-  --grid-dot-offset: 0.5px;
+  --ves-background-start-color: var(--ves-global-color-dusk);
+  --ves-background-end-color: var(--ves-global-color-light);
+  --ves-grid-line-color: var(--ves-global-color-ice);
+  --ves-grid-line-color-secondary: var(--ves-global-color-asteroid-light-2);
+  --ves-grid-line-color-tertiary: var(--ves-global-color-aurora-dark-1);
+  --ves-grid-dot-color: var(--ves-global-color-asteroid);
 
-  --ves-border-radius: 0;
-
-  --vignette-shadow-start: oklch(0.14 0.01 249.02);
-  --vignette-shadow-end: oklch(0.14 0.02 247.84);
-  --vignette-glow-start: oklch(0.47 0.08 230 / 0.1);
-  --vignette-glow-end: oklch(0.18 0.06 250 / 0.1);
+  --ves-vignette-shadow-start: oklch(
+    from var(--ves-global-color-midnight) l c h / 0
+  );
+  --ves-vignette-shadow-end: var(--ves-global-color-midnight);
+  --ves-vignette-glow-start: oklch(
+    from var(--ves-global-color-asteroid-light-1) l c h / 0.1
+  );
+  --ves-vignette-glow-end: oklch(from var(--ves-global-color-dusk) l c h / 0.1);
 
   --ves-border-color: var(--ves-global-color-kyanite);
   --ves-divider-color: var(--ves-global-color-kyanite);
 
-  --main-glow-color: var(--ves-global-color-kyanite);
-  --main-glow-height: calc(var(--ves-grid-size) * 3);
+  --ves-main-glow-color: var(--ves-global-color-kyanite);
+  --ves-main-glow-height: calc(var(--ves-grid-size) * 3);
 
   --ves-grid-gutter: var(--ves-grid-size);
 
@@ -34,18 +31,16 @@
   --ves-state-hover-color: var(--ves-global-color-enceladus);
   --ves-state-hover-bg-color: var(--ves-global-color-celestial);
   --ves-state-active-bg-color: var(--ves-global-color-kyanite);
-  --ves-state-selected-bg-color: color-mix(
-    in oklch,
-    var(--ves-global-color-kyanite),
-    var(--ves-global-color-cerulean) 30%
-  );
+  --ves-state-selected-bg-color: var(--ves-global-color-celestial);
   --ves-state-selected-indicator-color: var(--ves-global-color-enceladus);
   --ves-state-focus-ring-color: var(--ves-global-color-cerulean);
+  --ves-state-focus-ring-width: var(--ves-border-width-1);
+  --ves-state-focus-ring-offset: -1px;
   --ves-state-disabled-foreground-color: var(
     --ves-global-color-asteroid-light-2
   );
 
-  --ves-paragraph-letter-spacing: 0.07em;
+  --ves-paragraph-letter-spacing: var(--ves-letter-spacing-1);
 }
 
 @media (width <= 600px) {

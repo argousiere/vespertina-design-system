@@ -3,6 +3,6 @@
   font-weight: var(--ves-font-weight-semibold);
   font-size: var(--ves-font-size-2xs);
   font-family: var(--ves-font-family-mono);
-  letter-spacing: 0.3em;
+  letter-spacing: var(--ves-letter-spacing-4);
   text-transform: uppercase;
 }

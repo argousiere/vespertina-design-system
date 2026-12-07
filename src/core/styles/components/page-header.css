@@ -16,7 +16,7 @@
 .ves-page-header__description {
   margin: 0 0 var(--ves-grid-gutter);
   border: solid var(--ves-page-header-border-color);
-  border-width: 1px 0;
+  border-width: var(--ves-border-width-1) 0;
   padding: var(--ves-spacing-5) var(--ves-spacing-6);
   font-style: italic;
   font-size: var(--ves-font-size-sm);

@@ -100,7 +100,7 @@ const Thumbnail: React.FC<ThumbnailProps> = ({
             className="ves-thumbnail__caption ves-thumbnail__caption--clamped"
             style={
               {
-                '--clamp-text-lines': captionMaxLines ?? 1,
+                '--ves-clamp-text-lines': captionMaxLines ?? 1,
               } as React.CSSProperties
             }
           >

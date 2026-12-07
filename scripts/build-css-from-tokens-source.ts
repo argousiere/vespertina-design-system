@@ -46,12 +46,14 @@ export const writeTokens = async () => {
     `${pathToFileURL(sourcePath).href}?t=${Date.now()}`
   );
 
+  const baseRemSize = tokens.base['--ves-font-size-base'].value;
+
   const customProperties = Object.entries<Record<string, Token>>(tokens).map(
     ([groupName, group]) => {
       return [
         `  /* ${groupName} */`,
         ...Object.entries(group).map(([variable, token]) => {
-          return toDeclaration(variable, token, config.baseRemSize);
+          return toDeclaration(variable, token, baseRemSize);
         }),
       ].join('\n');
     }
@@ -60,8 +62,6 @@ export const writeTokens = async () => {
   const css = `/* Generated from ${config.sourcePath} by scripts/build-css-from-tokens-source.ts. Do not edit. */
 
 :root {
-  --ves-font-size-base: ${config.baseRemSize}px;
-
 ${customProperties.join('\n\n')}
 }
 `;

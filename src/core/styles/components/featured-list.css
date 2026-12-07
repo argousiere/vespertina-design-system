@@ -30,7 +30,7 @@
     transparent
   );
 
-  border: 1px solid var(--ves-border-color);
+  border: var(--ves-border-width-1) solid var(--ves-border-color);
 
   &:hover {
     border-color: var(--ves-featured-list-item-hover-border-color);
@@ -76,13 +76,13 @@
 }
 
 .ves-featured-list__item-title {
-  border-bottom: 1px solid var(--ves-divider-color);
+  border-bottom: var(--ves-border-width-1) solid var(--ves-divider-color);
   font-size: var(--ves-font-size-base);
   text-transform: none;
 }
 
 .ves-featured-list__item-description {
-  --clamp-text-lines: 3;
+  --ves-clamp-text-lines: 3;
 
   text-align: left;
 }

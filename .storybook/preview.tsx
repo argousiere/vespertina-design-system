@@ -43,8 +43,9 @@ const preview: Preview = {
         order: [
           'Introduction',
           'Design Tokens',
+          ['Colors', 'Spacing', 'Typography', 'Type Scale', 'Animation'],
           'Base',
-          ['Heading', 'Iconography', 'Text'],
+          ['Background', 'Borders', 'Heading', 'Iconography', 'Text'],
           'Components',
           '*',
         ],

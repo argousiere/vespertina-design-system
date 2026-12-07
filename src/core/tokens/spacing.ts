@@ -21,7 +21,9 @@ const scale: SpacingToken[] = Object.entries(tokens.spacing).map(
 // Vertical rhythm: component heights are multiples of the grid size
 const grid = {
   variable: '--ves-grid-size',
-  value: tokens.grid['--ves-grid-size'].value,
+  value:
+    tokens.grid['--ves-grid-size'].value /
+    tokens.base['--ves-font-size-base'].value,
 };
 
 const spacing = {

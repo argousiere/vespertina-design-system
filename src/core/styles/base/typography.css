@@ -3,8 +3,8 @@ html {
 }
 
 .vespertina-theme {
-  font-size: 14px;
-  line-height: 1.6;
+  font-size: var(--ves-font-size-base);
+  line-height: var(--ves-line-height-relaxed);
   font-family: var(--ves-font-family-primary);
 
   h1,
@@ -14,7 +14,7 @@ html {
   h5,
   h6 {
     font-weight: var(--ves-font-weight-regular);
-    letter-spacing: 0.1em;
+    letter-spacing: var(--ves-letter-spacing-2);
     text-transform: uppercase;
   }
 

@@ -4,7 +4,7 @@
   --ves-tooltip-offset: var(--ves-spacing-2);
   --ves-tooltip-max-width: 320px;
 
-  border: 1px solid var(--ves-tooltip-border-color);
+  border: var(--ves-border-width-1) solid var(--ves-tooltip-border-color);
   background: var(--ves-tooltip-bg-color);
   padding: var(--ves-spacing-3) var(--ves-spacing-4);
   max-width: min(
@@ -13,7 +13,7 @@
   );
   color: var(--ves-global-color-light);
   font-size: var(--ves-font-size-xs);
-  line-height: 1.5;
+  line-height: var(--ves-line-height-normal);
   font-family: var(--ves-font-family-primary);
   overflow-wrap: anywhere;
 }

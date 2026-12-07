@@ -18,7 +18,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  transition: background-color 0.08s ease-in-out;
+  transition: background-color var(--ves-duration-1) var(--ves-easing-in-out);
   cursor: pointer;
   border: 0;
   background: transparent;
@@ -28,7 +28,7 @@
   color: var(--ves-toolbar-action-color);
   font-size: var(--ves-font-size-md);
   font-family: var(--ves-font-family-primary);
-  letter-spacing: 0.1em;
+  letter-spacing: var(--ves-letter-spacing-2);
 }
 
 .ves-toolbar__action:hover {
@@ -36,8 +36,9 @@
 }
 
 .ves-toolbar__action:focus-visible {
-  outline: 1px solid var(--ves-toolbar-action-focus-color);
-  outline-offset: -1px;
+  outline: var(--ves-state-focus-ring-width) solid
+    var(--ves-toolbar-action-focus-color);
+  outline-offset: var(--ves-state-focus-ring-offset);
 }
 
 .ves-toolbar__action:active {

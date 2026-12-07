@@ -1,0 +1,24 @@
+import { Canvas, Meta, Title } from '@storybook/addon-docs/blocks';
+import tokens from '@core/tokens/tokens';
+import TokensTable from './TokensTable';
+import * as AnimationStories from './Animation.stories';
+
+<Meta of={AnimationStories} />
+
+<Title>Animation</Title>
+
+## Durations
+
+<TokensTable tokens={tokens.durations} />
+
+Each circle pulses with its duration and `--ves-easing-in-out`.
+
+<Canvas of={AnimationStories.Durations} />
+
+## Easings
+
+<TokensTable tokens={tokens.easings} />
+
+Each circle pulses with its easing and `--ves-duration-4`.
+
+<Canvas of={AnimationStories.Easings} />
