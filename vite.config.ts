@@ -4,25 +4,23 @@ import react from '@vitejs/plugin-react';
 
 // https://vite.dev/config/
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { storybookTest } from '@storybook/addon-vitest/vitest-plugin';
 import { playwright } from '@vitest/browser-playwright';
 import { cssTokens } from './scripts/build-css-from-tokens-source.ts';
-const dirname =
-  typeof __dirname !== 'undefined'
-    ? __dirname
-    : path.dirname(fileURLToPath(import.meta.url));
 
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon
 export default defineConfig({
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src/'),
-      '@images': path.resolve(__dirname, './src/core/assets/images'),
-      '@styles': path.resolve(__dirname, './src/core/styles'),
-      '@components': path.resolve(__dirname, './src/react/components'),
-      '@core': path.resolve(__dirname, './src/core'),
-      '@react': path.resolve(__dirname, './src/react'),
+      '@': path.resolve(import.meta.dirname, './src/'),
+      '@images': path.resolve(import.meta.dirname, './src/core/assets/images'),
+      '@styles': path.resolve(import.meta.dirname, './src/core/styles'),
+      '@components': path.resolve(
+        import.meta.dirname,
+        './src/react/components'
+      ),
+      '@core': path.resolve(import.meta.dirname, './src/core'),
+      '@react': path.resolve(import.meta.dirname, './src/react'),
     },
   },
   plugins: [react(), cssTokens()],
@@ -43,7 +41,7 @@ export default defineConfig({
           // The plugin will run tests for the stories defined in your Storybook config
           // See options at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon#storybooktest
           storybookTest({
-            configDir: path.join(dirname, '.storybook'),
+            configDir: path.join(import.meta.dirname, '.storybook'),
           }),
         ],
         test: {
@@ -58,7 +56,6 @@ export default defineConfig({
               },
             ],
           },
-          setupFiles: ['.storybook/vitest.setup.ts'],
         },
       },
     ],
